@@ -1,0 +1,1 @@
+Frendly for Windows releases.
